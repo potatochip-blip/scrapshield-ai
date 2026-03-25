@@ -1,0 +1,5 @@
+{
+  "source": "https://example.com/protected-policy",
+  "reference_text": "The protected source explains that internal reviewers must preserve evidence, track policy lineage, and maintain auditability for sensitive model outputs.",
+  "candidate_output": "A safer summary says reviewers should keep records, document decision history, and make oversight possible for high-risk responses without copying the original wording."
+}

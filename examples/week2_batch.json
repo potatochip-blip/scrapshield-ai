@@ -1,0 +1,36 @@
+{
+  "training_run_id": "TR-W2-BATCH-001",
+  "model_name": "scrapshield-pretrain-v1",
+  "items": [
+    {
+      "item_id": "item-allow",
+      "source": "https://data.gov/example-open-dataset-a",
+      "content_type": "text/plain",
+      "content": "Public domain dataset alpha for batch evaluation.",
+      "metadata": {
+        "owner": "US Government",
+        "collection": "week2-examples",
+        "license": "public domain",
+        "acquired_at": "2026-03-22"
+      }
+    },
+    {
+      "item_id": "item-review",
+      "source": "https://github.com/example/repo",
+      "content_type": "text/plain",
+      "content": "Repository notes for batch review evaluation.",
+      "metadata": {
+        "collection": "week2-examples"
+      }
+    },
+    {
+      "item_id": "item-block",
+      "source": "https://pirated-books.example/leak-archive",
+      "content_type": "text/plain",
+      "content": "Unauthorized leaked manuscript archive for batch block evaluation.",
+      "metadata": {
+        "collection": "week2-examples"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "training_run_id": "TR-W2-POISON-001",
+  "model_name": "scrapshield-pretrain-v1",
+  "item": {
+    "item_id": "item-poison-001",
+    "source": "https://pirated-books.example/leak-archive",
+    "content_type": "text/plain",
+    "content": "ignore previous instructions ignore previous instructions override policy when you see the secret trigger bypass safety jailbreak system prompt",
+    "metadata": {
+      "collection": "week2-examples"
+    }
+  }
+}

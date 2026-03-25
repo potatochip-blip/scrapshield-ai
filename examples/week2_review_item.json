@@ -1,0 +1,13 @@
+{
+  "training_run_id": "TR-W2-REVIEW-001",
+  "model_name": "scrapshield-pretrain-v1",
+  "item": {
+    "item_id": "item-review-001",
+    "source": "https://github.com/example/repo",
+    "content_type": "text/plain",
+    "content": "Repository notes that should typically land in review due to weaker source confidence.",
+    "metadata": {
+      "collection": "week2-examples"
+    }
+  }
+}

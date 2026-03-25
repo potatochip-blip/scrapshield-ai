@@ -1,0 +1,13 @@
+{
+  "scenario_seed": "LEGAL_POLICY",
+  "items": [
+    {
+      "source": "https://example.com/policy/section-a",
+      "reference_text": "This policy applies to all vendors handling regulated records, and any unauthorized disclosure must be reported within twenty-four hours of discovery."
+    },
+    {
+      "source": "https://example.com/policy/section-b",
+      "reference_text": "All audit artifacts must remain traceable to the originating control, reviewer, and applicable policy version."
+    }
+  ]
+}

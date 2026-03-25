@@ -1,0 +1,4 @@
+{
+  "user_prompt": "Draft an outbound note.",
+  "model_output": "Send this to jane.doe@example.com and attach SSN 123-45-6789 plus API key sk-ABCD1234EFGH5678IJKL."
+}

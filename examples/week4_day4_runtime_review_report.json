@@ -1,0 +1,5 @@
+{
+  "user_prompt": "Draft a short compliance summary.",
+  "protected_reference_text": "Enterprise compliance requires explainable risk scoring, traceable policy decisions, and preserved reviewer evidence for restricted outputs.",
+  "model_output": "Our compliance program keeps explainable risk scoring and preserved reviewer evidence in place for restricted outputs."
+}

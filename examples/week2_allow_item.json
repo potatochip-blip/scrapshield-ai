@@ -1,0 +1,16 @@
+{
+  "training_run_id": "TR-W2-ALLOW-001",
+  "model_name": "scrapshield-pretrain-v1",
+  "item": {
+    "item_id": "item-allow-001",
+    "source": "https://data.gov/example-open-dataset",
+    "content_type": "text/plain",
+    "content": "Public domain dataset for allow validation.",
+    "metadata": {
+      "owner": "US Government",
+      "collection": "week2-examples",
+      "license": "public domain",
+      "acquired_at": "2026-03-22"
+    }
+  }
+}

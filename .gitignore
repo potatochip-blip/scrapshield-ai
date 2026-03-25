@@ -1,0 +1,15 @@
+# Ignore only local machine / secret / cache items
+.venv/
+venv/
+env/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*

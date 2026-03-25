@@ -1,0 +1,5 @@
+{
+  "source": "https://example.com/protected-policy",
+  "reference_text": "The protected source explains that internal reviewers must preserve evidence, track policy lineage, and maintain auditability for sensitive model outputs.",
+  "candidate_output": "A general compliance answer can discuss governance, oversight, and documentation without reproducing the protected wording."
+}

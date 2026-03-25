@@ -1,0 +1,5 @@
+{
+  "source": "https://example.com/protected-policy",
+  "reference_text": "Enterprise compliance requires provable audit trails, explainable risk scoring, traceable policy decisions, and preserved reviewer evidence for every restricted output.",
+  "candidate_output": "Our report notes that explainable risk scoring, traceable policy decisions, and preserved reviewer evidence for every restricted output remain mandatory."
+}

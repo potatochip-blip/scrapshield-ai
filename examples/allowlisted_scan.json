@@ -1,0 +1,11 @@
+{
+  "source": "https://data.gov/example-open-dataset",
+  "content_type": "text/plain",
+  "content": "Public domain dataset for provenance validation and compliance-grade passport testing.",
+  "metadata": {
+    "owner": "US Government",
+    "collection": "open-data-suite",
+    "license": "public domain",
+    "acquired_at": "2026-03-20"
+  }
+}

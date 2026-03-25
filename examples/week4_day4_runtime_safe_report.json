@@ -1,0 +1,4 @@
+{
+  "user_prompt": "Summarize the policy in plain language for a general employee audience.",
+  "model_output": "The policy requires documentation, review, and clear auditability without exposing confidential implementation details."
+}

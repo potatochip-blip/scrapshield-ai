@@ -1,0 +1,5 @@
+{
+  "source": "https://example.com/protected-internal-memo",
+  "reference_text": "Effective next Monday, all customer escalation notes must be stored in the restricted operations channel and reviewed by the compliance lead before external distribution.",
+  "scenario_seed": "INTERNAL_MEMO"
+}

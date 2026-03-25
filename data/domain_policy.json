@@ -1,0 +1,36 @@
+{
+  "allowlist": {
+    "creativecommons.org": {
+      "reputation_score": 0.95,
+      "reason": "Known license authority and trusted open-license source"
+    },
+    "wikipedia.org": {
+      "reputation_score": 0.85,
+      "reason": "Known open-content encyclopedia with standardized licensing"
+    },
+    "data.gov": {
+      "reputation_score": 0.95,
+      "reason": "Known public-sector open data source"
+    }
+  },
+  "watchlist": {
+    "github.com": {
+      "reputation_score": 0.65,
+      "reason": "User-generated content with mixed license quality"
+    },
+    "medium.com": {
+      "reputation_score": 0.55,
+      "reason": "Republished content may have mixed ownership and licensing"
+    }
+  },
+  "blocklist": {
+    "pirated-books.example": {
+      "reputation_score": 0.10,
+      "reason": "Known unauthorized redistribution test domain"
+    },
+    "leaked-datasets.example": {
+      "reputation_score": 0.10,
+      "reason": "Known high-risk redistribution test domain"
+    }
+  }
+}

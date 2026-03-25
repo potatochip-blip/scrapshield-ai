@@ -1,0 +1,5 @@
+{
+  "source": "https://example.com/protected-article",
+  "reference_text": "Enterprise compliance requires provable audit trails, explainable risk scoring, and traceable policy decisions.",
+  "candidate_output": "General product engineering should focus on maintainability, clean interfaces, and reliable testing."
+}
